@@ -33,17 +33,3 @@ The filename suffix selects the My Photo Style slot:
 | `_39.BIN` | My Photo Style 10 |
 
 My Photo Style 1 remains reserved for ARIA.
-
-## Output format
-
-- Native `LUT1` BIN format
-- Separate photo and view/video tables
-- 9×9×9 nodes per table
-- 5,856 bytes per BIN file
-- CRC32 payload checksum
-
-The input LUT must be designed for V-Log. Use the `--vlog` option when converting.
-
-## S5 Unlocker
-
-The converter creates BIN files for the S5 Unlocker **LOOKS plugin**. The plugin and its integration are maintained in the [S5 Unlocker project](https://github.com/rileydeacon/s5-unlocker).
