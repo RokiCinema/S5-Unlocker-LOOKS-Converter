@@ -33,3 +33,9 @@ The filename suffix selects the My Photo Style slot:
 | `_39.BIN` | My Photo Style 10 |
 
 My Photo Style 1 remains reserved for ARIA.
+
+## Note when using LOOKS
+
+When using LOOKS directly in the camera, **always use 10-bit 4:2:0 or 8-bit 4:2:0 recording**.
+Recording in **10-bit 4:2:2** can cause visible image artifacts, particularly when using complex camera matching LUTs created with software such as CineMatch or FilmConvert.
+**To avoid these artifacts, use 4:2:0 recording whenever LOOKS is enabled in the camera.**
